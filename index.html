@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Третьяк Александр — веб-разработчик</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/reset-css@5.0.2/reset.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Animate.css -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+    <!-- ========== НАВИГАЦИЯ ========== -->
+    <header class="header">
+        <nav class="nav">
+            <div class="logo">
+                <i class="fa-solid fa-hippo fa-xl fa-fade"></i>
+            </div>
+            <div class="navigation">
+                <a href="#">Главная</a>
+                <a href="#Portfolio">Портфолио</a>
+                <a href="#Contact">Контакты</a>
+            </div>
+        </nav>
+
+        <div class="container">
+            <div class="header-row">
+                <img src="img/me.jpg"
+                     alt="Третьяк Александр"
+                     class="header-img wow animate__animated animate__fadeInLeft">
+
+                <div class="header-desc wow animate__animated animate__fadeInRight">
+                    <!-- Таймер -->
+                    <div class="header-timer">
+                        <p class="header-timer-text">до конца дня осталось</p>
+                        <samp class="header-timer-clock" id="countdown">00 : 00 : 00</samp>
+                    </div>
+                    <h1>Третьяк Александр</h1>
+                    <p class="header-text">
+                        фрилансер, веб-разработчик,<br> создание сайтов
+                    </p>
+                    <div class="header-btns">
+                        <a href="#Portfolio" class="btn">Портфолио</a>
+                        <a href="#Contact" class="btn-outline">Контакты</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ========== ПОРТФОЛИО ========== -->
+    <section id="Portfolio" class="portfolio">
+        <div class="container">
+            <h2 class="section-title wow animate__animated animate__fadeInUp">Портфолио</h2>
+
+            <div class="portfolio-grid">
+                <article class="portfolio-card wow animate__animated animate__zoomIn" data-wow-delay="0.1s">
+                    <img src="img/project1.jpg" alt="Магазин мебели" class="portfolio-img">
+                    <h3 class="portfolio-card-title">Сайт магазина мебели</h3>
+                    <p class="portfolio-card-text">Лендинг для интернет-магазина мебели. Адаптив, анимации, форма заказа.</p>
+                </article>
+
+                <article class="portfolio-card wow animate__animated animate__zoomIn" data-wow-delay="0.3s">
+                    <img src="img/project2.jpg" alt="Туристическое агентство" class="portfolio-img">
+                    <h3 class="portfolio-card-title">Сайт туристического агентства</h3>
+                    <p class="portfolio-card-text">Лендинг турагентства GoTravel. Каталог туров, форма бронирования.</p>
+                </article>
+
+                <article class="portfolio-card wow animate__animated animate__zoomIn" data-wow-delay="0.5s">
+                    <img src="img/project3.jpg" alt="Жилой комплекс" class="portfolio-img">
+                    <h3 class="portfolio-card-title">Сайт жилого комплекса</h3>
+                    <p class="portfolio-card-text">Промо-сайт ЖК LoftHouse. Слайдер, интерактивная карта, форма заявки.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== КОНТАКТЫ ========== -->
+    <section id="Contact" class="contact">
+        <div class="container">
+            <h2 class="section-title wow animate__animated animate__fadeInUp">Контакты</h2>
+
+            <div class="contact-list">
+                <a href="https://t.me/example" class="contact-item wow animate__animated animate__fadeInUp" target="_blank" rel="noopener">
+                    <i class="fa-brands fa-telegram"></i>
+                    <span>Написать в Telegram</span>
+                </a>
+                <a href="https://max.ru/example" class="contact-item wow animate__animated animate__fadeInUp" data-wow-delay="0.15s" target="_blank" rel="noopener">
+                    <i class="fa-solid fa-comment"></i>
+                    <span>Отправить в Max</span>
+                </a>
+                <a href="https://vk.com/example" class="contact-item wow animate__animated animate__fadeInUp" data-wow-delay="0.3s" target="_blank" rel="noopener">
+                    <i class="fa-brands fa-vk"></i>
+                    <span>Связаться Вконтакте</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== ПОДВАЛ ========== -->
+    <footer class="footer">
+        <div class="container">
+            <p>© Третьяк Александр</p>
+            <p>HTML-вёрстка, создание сайтов</p>
+            <p>2026</p>
+        </div>
+    </footer>
+
+    <!-- WOW.js init -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"></script>
+    <script> new WOW().init(); </script>
+    <!-- Таймер -->
+    <script src="js/timer.js"></script>
+
+</body>
+</html>
